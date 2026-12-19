@@ -2,6 +2,10 @@
 
 **Live Application:** https://sense-ai-ignite64.vercel.app/
 
+**Demo video, report, certificate and proof (Google Drive):** https://drive.google.com/drive/folders/19P_4HqjgCNu0a-Bgjnai162V6Xr9sGLr?usp=sharing
+
+**Result:** Finalist – IGNITE64 Global AI Hackathon 2026 (Telecom AI track), presented live on 21 June 2026.
+
 Built for **IGNITE64 Global AI Hackathon 2026** — Telecom AI Track
 Solo Builder: Krisha Udayaprakash Poojari
 
