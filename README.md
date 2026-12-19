@@ -13,7 +13,7 @@ Solo Builder: Krisha Udayaprakash Poojari
 
 ## The Problem
 
-In June 2026, a building fire in New Delhi killed 21 people, including foreign nationals. Communication systems collapsed exactly when they were needed most — WiFi lost power, mobile networks became congested. SenseAI is built to solve exactly that failure: ensuring critical safety information reaches people even when telecom infrastructure fails during a crisis.
+On 3 June 2026, a fire at a hotel in Malviya Nagar, New Delhi, killed at least 21 people, many of them foreign nationals. Large emergencies typically congest mobile networks, Wi-Fi fails with power loss, and most emergency apps assume the network works. SenseAI is built to solve exactly that failure: ensuring critical safety information reaches people even when telecom infrastructure fails during a crisis.
 
 ## Core Features
 
